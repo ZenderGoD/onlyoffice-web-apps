@@ -1,0 +1,46 @@
+{
+  "editors": {
+    "package": "onlyoffice-documentserver_amd64.deb",
+    "version": "9.4.0-129",
+    "upstreamTag": "v9.4.0.129",
+    "source": "https://github.com/ONLYOFFICE/DocumentServer/releases/download/v9.4.0/onlyoffice-documentserver_amd64.deb",
+    "sha256": "0860e68c4fecf429b4e13602a4a5ec6945e6ec9f0e9af9867ef0171845aa07df",
+    "sourceRepositories": [
+      "https://github.com/ONLYOFFICE/web-apps",
+      "https://github.com/ONLYOFFICE/sdkjs",
+      "https://github.com/ONLYOFFICE/core"
+    ]
+  },
+  "converter": {
+    "label": "third-party build of ONLYOFFICE core v9.4.0.131: the files assemble-editor.mjs checks today. Our own build (converterOwn) has not replaced it yet",
+    "source": "https://github.com/wasmtools/office-web",
+    "commit": "80b7e9ebcd2b3d8b6f8208eb4f4d526739d6be5e",
+    "files": {
+      "x2t.js": "dd096e9d079aea3d1520b13dafb09f7d9dad3d814ff076bd00050f3362f70610",
+      "x2t.wasm": "743e4ea8f59d1c3145205e3843a99968fc86d10ccec556eb422e012e33c985bd"
+    }
+  },
+  "converterOwn": {
+    "label": "our own reproducible build of ONLYOFFICE core v9.4.0.129 (recipe: x2t/). Informational: assemble-editor.mjs does not read this key yet; the binaries are not in git",
+    "recipe": "x2t/",
+    "upstreamTag": "v9.4.0.129",
+    "upstreamCommit": "a016fc2868b9f99f59dd30aa2088e68bbe5104af",
+    "baseline": {
+      "x2t.js": "19ccdd5ba0a1920bbeab6ca5bca9df8333056aeedc54f3b906d491ad9453aafb",
+      "x2t.wasm": "032374675e5e3821cce342e854b39b7ba1042df6a082f53c03c8dcc3d93316ec"
+    },
+    "tuned": {
+      "x2t.js": "03394bbe5acbb25187d5469a832d2870afd3cf0c213819f1062a4f914fb39de9",
+      "x2t.wasm": "b0a0b805afd8334d0ae9c8d7ad49dbd6850576a3b7308ec45e179e726359907e"
+    }
+  },
+  "notice": {
+    "modifiedBy": "IMAI Studio Inc.",
+    "modificationDates": [
+      "2026-12-10"
+    ],
+    "sourceRepository": "https://github.com/ZenderGoD/onlyoffice-web-apps",
+    "licenseUrl": "https://www.gnu.org/licenses/agpl-3.0.html",
+    "upstreamSourceTag": "v9.4.0.129"
+  }
+}

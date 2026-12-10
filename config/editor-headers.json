@@ -1,0 +1,31 @@
+{
+  "frameOptions": "SAMEORIGIN",
+  "contentSecurityPolicy": [
+    "default-src 'self' blob: data:",
+    "script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob:",
+    "style-src 'self' 'unsafe-inline'",
+    "img-src 'self' data: blob:",
+    "font-src 'self' data: blob:",
+    "media-src 'self' data: blob:",
+    "worker-src 'self' blob:",
+    "connect-src 'self' data: blob:",
+    "frame-src 'self' blob:",
+    "frame-ancestors 'self'",
+    "object-src 'none'",
+    "base-uri 'self'",
+    "form-action 'none'"
+  ],
+  "reportOnlyPolicy": "default-src 'self' blob: data: 'unsafe-inline' 'unsafe-eval'",
+  "cacheControl": "public, max-age=3600",
+  "hostAllowed": [
+    "^web-apps/apps/api/documents/api\\.js$",
+    "^web-apps/apps/(documenteditor|spreadsheeteditor|presentationeditor)/main/.+",
+    "^web-apps/apps/common/.+",
+    "^web-apps/vendor/.+",
+    "^sdkjs/.+",
+    "^fonts/.+",
+    "^browser-office/.+",
+    "^license/.+",
+    "^(document_editor_service_worker\\.js|plugins\\.json|themes\\.json|LICENSE\\.txt|NOTICE\\.txt|SOURCE-OFFER\\.txt|3rd-Party\\.txt|MANIFEST\\.json)$"
+  ]
+}

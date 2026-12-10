@@ -1,0 +1,2 @@
+X2T_LTO=0
+X2T_DROP=DjVuFile|XpsFile|OFDFile|IWorkFile|HWPFile|EpubFile|Fb2File|PdfFile|DocxRenderer

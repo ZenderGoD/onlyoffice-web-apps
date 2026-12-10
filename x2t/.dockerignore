@@ -1,0 +1,5 @@
+mac/
+research/
+.git/
+runs/
+*.log

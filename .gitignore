@@ -1,0 +1,5 @@
+# Binaries are never committed: they are published as release assets with their sha256 (see x2t/README.md).
+x2t.wasm
+x2t.js
+/x2t/out/
+/x2t/out-tuned/

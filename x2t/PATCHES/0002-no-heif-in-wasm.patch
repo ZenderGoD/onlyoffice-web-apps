@@ -1,0 +1,13 @@
+diff --git a/DesktopEditor/graphics/pro/raster.pri b/DesktopEditor/graphics/pro/raster.pri
+index 13dbc4a7..8638a770 100644
+--- a/DesktopEditor/graphics/pro/raster.pri
++++ b/DesktopEditor/graphics/pro/raster.pri
+@@ -318,7 +318,7 @@ SOURCES += \
+ 	$$LIB_GRAPHICS_PRI_PATH/raster/PICT/PICFile.cpp
+ 
+ !build_xp {
+-	CONFIG += support_heif
++	# CONFIG += support_heif   (x2t-wasm: HEIC decoding is not built)
+ }
+ 
+ support_heif {

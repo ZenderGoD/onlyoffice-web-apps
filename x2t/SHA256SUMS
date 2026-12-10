@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (c) 2026 IMAI Studio Inc.
+# sha256 of the converter binaries built from the recipe in this folder (ONLYOFFICE core v9.4.0.129).
+# The lines below are in `sha256sum -c` format (put each file under its "baseline/" or "tuned/" name to check it).
+# The binaries are NOT in git: they are published as release assets / object-store files (see README.md).
+#
+# baseline/x2t.wasm   53,562,679 bytes   ./build.sh
+# baseline/x2t.js        115,014 bytes   ./build.sh
+# tuned/x2t.wasm      46,045,504 bytes   tuned/build-tuned.sh
+# tuned/x2t.js           123,812 bytes   tuned/build-tuned.sh
+# The x2t.js of a build only works with the x2t.wasm of the same build.
+032374675e5e3821cce342e854b39b7ba1042df6a082f53c03c8dcc3d93316ec  baseline/x2t.wasm
+19ccdd5ba0a1920bbeab6ca5bca9df8333056aeedc54f3b906d491ad9453aafb  baseline/x2t.js
+b0a0b805afd8334d0ae9c8d7ad49dbd6850576a3b7308ec45e179e726359907e  tuned/x2t.wasm
+03394bbe5acbb25187d5469a832d2870afd3cf0c213819f1062a4f914fb39de9  tuned/x2t.js

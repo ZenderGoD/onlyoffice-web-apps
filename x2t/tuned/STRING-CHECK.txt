@@ -1,0 +1,27 @@
+Occurrences of marker strings inside the two files (tuned/tools/string-check.sh, text search only).
+A marker that is present in the baseline and absent in the tuned file supports, and does not prove, that the code of that
+component is not in the tuned file. "libpsd", "gumbo", "katana", "OpenSSL" stay because their libraries stay.
+Short markers ("HWP", "OFD", "Hyphen") also match unrelated words, so a small non-zero count is not evidence of the library.
+
+marker         baseline x2t.wasm            tuned x2t.wasm
+DjVu           185                          0                           
+DjVuLibre      0                            0                           
+IW44           36                           0                           
+Glyph & Cog    0                            0                           
+Splash         0                            0                           
+JBIG2Stream    1                            0                           
+librevenge     117                          0                           
+libodfgen      2                            0                           
+libetonyek     1246                         0                           
+HWP            64                           3                           
+Epub           0                            0                           
+FB2            0                            0                           
+XPS            6                            0                           
+OFD            26                           1                           
+jbig           0                            0                           
+libpsd         30                           30                          
+gumbo          13                           13                          
+md4c           0                            0                           
+katana         28                           28                          
+Hyphen         4                            2                           
+OpenSSL        22                           22                          

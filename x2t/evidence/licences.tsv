@@ -1,0 +1,45 @@
+Common/3dParty/apple/glm/copying.txt	2865	62d2d642c7d054d4	GLM is licensed under The Happy Bunny License or MIT License
+Common/3dParty/apple/libetonyek/COPYING	16726	fab3dd6bdab226f1	Mozilla Public License Version 2.0
+Common/3dParty/apple/libodfgen/COPYING.LGPL	26521	592987e8510228d5	                  GNU LESSER GENERAL PUBLIC LICENSE
+Common/3dParty/apple/libodfgen/COPYING.MPL	16726	fab3dd6bdab226f1	Mozilla Public License Version 2.0
+Common/3dParty/apple/librevenge/COPYING.LGPL	26521	592987e8510228d5	                  GNU LESSER GENERAL PUBLIC LICENSE
+Common/3dParty/apple/librevenge/COPYING.MPL	16726	fab3dd6bdab226f1	Mozilla Public License Version 2.0
+Common/3dParty/apple/mdds/LICENSE	1062	559cdfad8d02644d	Copyright (c) 2010-2015 Kohei Yoshida
+Common/3dParty/brotli/brotli/LICENSE	1084	3d180008e36922a4	Copyright (c) 2009, 2010, 2013-2016 by the Brotli Authors.
+Common/3dParty/cryptopp/License.txt	4032	78e4010b682cb941	Compilation Copyright (c) 1995-2019 by Wei Dai.  All rights reserved.
+Common/3dParty/harfbuzz/harfbuzz/COPYING	1971	ba8f810f2455c2f0	HarfBuzz is licensed under the so-called "Old MIT" license.  Details follow.
+Common/3dParty/harfbuzz/harfbuzz/src/ms-use/COPYING	1141	c2cfccb812fe4821	    MIT License
+Common/3dParty/html/gumbo-parser/COPYING	11357	c71d239df91726fc	                                 Apache License
+Common/3dParty/html/katana-parser/COPYING	1087	9448df54ff69cafe	The MIT License (MIT)
+Common/3dParty/html/katana-parser/LICENSE	1088	ec400e80cb6f4188	The MIT License (MIT)
+Common/3dParty/hyphen/hyphen/COPYING	974	706294d8b12dd1b1	GPL 2.0/LGPL 2.1/MPL 1.1 tri-license
+Common/3dParty/hyphen/hyphen/COPYING.LGPL	26532	5bbcbb737e60fe9d	                  GNU LESSER GENERAL PUBLIC LICENSE
+Common/3dParty/hyphen/hyphen/COPYING.MPL	25755	53692a2ed6c6a2c6	                          MOZILLA PUBLIC LICENSE
+Common/3dParty/md/md4c/LICENSE.md	1096	d30937367d5413e7	# The MIT License (MIT)
+Common/3dParty/openssl/openssl/external/perl/Text-Template-1.46/COPYING	18043	4d23c8c814e5baf0			    GNU GENERAL PUBLIC LICENSE
+Common/3dParty/openssl/openssl/LICENSE	6121	c32913b33252e711	  LICENSE ISSUES
+Common/copyright.txt	20	22fc12f4d6498891	
+DesktopEditor/agg-2.4/copying	2605	f580c4e73d78e6f4	Anti-Grain Geometry has dual licensing model. The Modified BSD 
+DesktopEditor/agg-2.4/gpc/copying.txt	905	cf2ebb93ab960209	Copyright: (C) 1997-1999, Advanced Interfaces Group,
+DesktopEditor/agg-2.4/src/copying	454	d124f8b675fbc7ec	Copyright (C) 2002-2005 Maxim Shemanarev (McSeem) 
+DesktopEditor/cximage/CxImage/license.txt	2352	f50c9c12604dafcd	COPYRIGHT NOTICE, DISCLAIMER, and LICENSE:
+DesktopEditor/cximage/jasper/LICENSE	2744	edf9f4257cc33a1f	JasPer License Version 2.0
+DesktopEditor/cximage/jbig/copying.txt	17982	91df39d1816bfb17			    GNU GENERAL PUBLIC LICENSE
+DesktopEditor/cximage/libpsd/COPYING	25292	d245807f90032872			  GNU LIBRARY GENERAL PUBLIC LICENSE
+DesktopEditor/cximage/mng/LICENSE.txt	4679	d2ab2151d732a827	/* * COPYRIGHT NOTICE:                                                      * */
+DesktopEditor/cximage/png/contrib/gregbook/COPYING	18097	d6cb0e9e560f5108	                    GNU GENERAL PUBLIC LICENSE
+DesktopEditor/cximage/png/contrib/gregbook/LICENSE	2373	b6a03c1803eb58ff	      Copyright (c) 1998-2008 Greg Roelofs.  All rights reserved.
+DesktopEditor/cximage/png/LICENSE	4187	693fd4bca4178b4b	COPYRIGHT NOTICE, DISCLAIMER, and LICENSE:
+DesktopEditor/freetype_names/freetype-2.5.3/docs/FTL.TXT	6910	93db264e083fa85b	                    The FreeType Project LICENSE
+DesktopEditor/freetype_names/freetype-2.5.3/docs/GPLv2.TXT	18334	6046da9f0fbc4708			    GNU GENERAL PUBLIC LICENSE
+DesktopEditor/freetype_names/freetype-2.5.3/docs/LICENSE.TXT	1648	18af1c0b2380b1ae	The  FreeType 2  font  engine is  copyrighted  work and  cannot be  used
+DesktopEditor/raster/Jp2/openjpeg/openjpeg-2.4.0/LICENSE	2112	a6af136f3e15038a	 * The copyright in this software is being made available under the 2-clauses 
+DesktopEditor/raster/Jp2/openjpeg/openjpeg-2.4.0/thirdparty/astyle/LICENSE.md	1094	2e8480e753b7a1d1	### MIT License
+DesktopEditor/raster/Jp2/openjpeg/openjpeg-2.4.0/thirdparty/liblcms2/COPYING	1078	c725daac91a9259c	Copyright (c) 1998-2011 Marti Maria Saguer
+DesktopEditor/raster/Jp2/openjpeg/openjpeg-2.4.0/thirdparty/libpng/LICENSE	4937	f01bdeecb7ce7a5a	COPYRIGHT NOTICE, DISCLAIMER, and LICENSE:
+DesktopEditor/xml/libxml2/Copyright	1312	7b5c35a856959625	list.c and the trio files, which are covered by a similar licence but
+LICENSE	37800	3a9b4b6ab698d668	                    GNU AFFERO GENERAL PUBLIC LICENSE
+OfficeUtils/src/zlib-1.2.11/contrib/dotzlib/LICENSE_1_0.txt	1337	8d8291caf1cee26d	Boost Software License - Version 1.0 - August 17th, 2003
+PdfFile/Resources/CMap/CMap/LICENSE.md	1453	feb8b068a4176818	Copyright 1990-2019 Adobe. All rights reserved.
+PdfFile/Resources/Fonts/COPYING	34520	57c8ff33c9c0cfc3	                    GNU AFFERO GENERAL PUBLIC LICENSE
+PdfFile/Resources/Fonts/LICENSE	440	772b1b47eead8722	GNU AFFERO GENERAL PUBLIC LICENSE Version 3 (see the file COPYING), with

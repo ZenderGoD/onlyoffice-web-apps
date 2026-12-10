@@ -1,0 +1,44 @@
+# build record
+built (UTC, wall clock; not part of the binary): 2026-12-10T12:17:37Z
+
+## source
+core        tags: v9.4.0.126 v9.4.0.127 v9.4.0.129 v9.4.0.130   commit a016fc2868b9f99f59dd30aa2088e68bbe5104af  https://github.com/ONLYOFFICE/core
+build_tools tags: v9.4.0.124 v9.4.0.125 v9.4.0.126 v9.4.0.127 v9.4.0.129 v9.4.0.130 v9.4.0.131   commit cf4cac0846d03e2e00a6fec5d1ecd4e9463086d5  https://github.com/ONLYOFFICE/build_tools
+(we asked for tag v9.4.0.129 in both; the pinned editor package is 9.4.0-129)
+core tree changes applied on top (git status):
+   M Common/3dParty/misc/proclimits.h
+   M DesktopEditor/graphics/pro/raster.pri
+   M X2tConverter/build/Qt/X2tConverter.pri
+files added:
+  ?? X2tConverter/src/wasm/x2t_wasm_doctrenderer_stub.cpp
+  ?? X2tConverter/src/wasm/x2t_wasm_main1.cpp
+
+## fetched third-party sources (commit, origin)
+harfbuzz/harfbuzz          894a1f72ee93a1fd8dc1d9218cb3fd8f048be29a  https://github.com/harfbuzz/harfbuzz.git
+brotli/brotli              a47d7475063eb223c87632eed806c0070e70da29  https://github.com/google/brotli.git
+html/gumbo-parser          aa91b27b02c0c80c482e24348a457ed7c3c088e0  https://github.com/google/gumbo-parser.git
+html/katana-parser         be6df458d4540eee375c513958dcb862a391cdd1  https://github.com/jasenhuang/katana-parser.git
+hyphen/hyphen              c281a3334362f78a1a6a85561807a63856afa1ae  https://github.com/hunspell/hyphen
+md/md4c                    481fbfbdf72daab2912380d62bb5f2187d438408  https://github.com/mity/md4c.git
+apple/glm                  33b4a621a697a305bc3a7610d290677b96beb181  https://github.com/g-truc/glm.git
+apple/libetonyek           cb396b4a9453a457469b62a740d8fb933c9442c3  https://github.com/LibreOffice/libetonyek.git
+apple/libodfgen            8ef8c171ebe3c5daebdce80ee422cf7bb96aa3bc  https://github.com/Distrotech/libodfgen.git
+apple/librevenge           becd044b519ab83893ad6398e3cbb499a7f0aaf4  https://github.com/Distrotech/librevenge.git
+apple/mdds                 0783158939c6ce4b0b1b89e345ab983ccb0f0ad0  https://github.com/kohei-us/mdds.git
+openssl/openssl            36eadf1f84daa965041cce410b4ff32cbda4ef08  https://github.com/openssl/openssl.git
+boost 1.84.0 release archive sha256: a5800f405508f5df8114558ca9855d2640a2de8f0445f051fa1c7c3383045724
+ICU: emscripten port (see build log line 'retrieving port: icu')
+
+## toolchain
+emcc:    emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 4.0.11 (d3432e7a2a6585331c94b041973fb16c9f332ce4)
+clang:   clang version 21.0.0git (https:/github.com/llvm/llvm-project 0f0079c29da4b4d5bbd43dced1db9ad6c6d11008)
+wasm-ld: LLD 21.0.0 (/b/s/w/ir/cache/git/chromium.googlesource.com-external-github.com-llvm-llvm--project 0f0079c29da4b4d5bbd43dced1db9ad6c6d11008)
+node:    v22.16.0
+qmake:   QMake version 3.1 Using Qt version 6.2.4 in /usr/lib/x86_64-linux-gnu 
+python:  Python 3.10.12
+emsdk:   d49219d03a41cd12f95a33ba84273c20d41fd350
+os:      Ubuntu 22.04.5 LTS  image base ubuntu:22.04@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb
+
+## outputs
+x2t.js        115014 bytes  sha256 19ccdd5ba0a1920bbeab6ca5bca9df8333056aeedc54f3b906d491ad9453aafb
+x2t.wasm    53562679 bytes  sha256 032374675e5e3821cce342e854b39b7ba1042df6a082f53c03c8dcc3d93316ec

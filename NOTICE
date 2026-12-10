@@ -1,0 +1,79 @@
+onlyoffice-web-apps
+Copyright (c) 2026 IMAI Studio Inc.
+Date of this notice: 2026-12-10
+
+This repository is licensed under the GNU Affero General Public License,
+version 3 only (SPDX: AGPL-3.0-only). The licence text is in the file LICENSE.
+
+------------------------------------------------------------------------
+1. What is in this repository
+------------------------------------------------------------------------
+
+Only IMAI Studio Inc. work: the scripts that assemble a static browser editor
+from the official ONLYOFFICE package, a small patch layer, the in-page
+"stand-in server" scripts (runtime/), and the version pins. It contains NO copy
+of the ONLYOFFICE editor itself. The editor files are taken, at build time,
+from the official ONLYOFFICE package named and hash-pinned in pins.json.
+
+------------------------------------------------------------------------
+2. ONLYOFFICE (the original software)
+------------------------------------------------------------------------
+
+The editors that the assembled output contains (web-apps, sdkjs) are ONLYOFFICE
+software, developed by Ascensio System SIA, Copyright (C) 2009-2026 Ascensio
+System SIA, licensed under the GNU Affero General Public License v3 (AGPLv3)
+together with the additional terms published by ONLYOFFICE in its LICENSE file.
+A copy of that file, as shipped in package 9.4.0-129, is in
+third-party/ONLYOFFICE-LICENSE.txt. The assembled output carries it again as
+LICENSE.txt.
+
+  - ONLYOFFICE website:       https://www.onlyoffice.com
+  - ONLYOFFICE source:        https://github.com/ONLYOFFICE/web-apps
+                              https://github.com/ONLYOFFICE/sdkjs
+                              https://github.com/ONLYOFFICE/core
+                              (tag v9.4.0.129, as named in pins.json)
+  - ONLYOFFICE trademarks:    https://www.onlyoffice.com/trademark-policy
+
+THE ASSEMBLED EDITOR IS A MODIFIED VERSION of ONLYOFFICE (see
+docs/MODIFICATION-NOTICE.md; date of modification 2026-12-10). It is based on
+the original ONLYOFFICE software developed by Ascensio System SIA. It is not
+affiliated with, endorsed by or supported by ONLYOFFICE or Ascensio System SIA.
+No trademark right is granted or claimed. The ONLYOFFICE name and logo are kept
+unchanged in the editor's own About panel, only to identify the original
+developer, as the licence requires.
+
+The package's third-party notices (3rd-Party.txt) and its license/ folder are
+copied unchanged into every assembled output.
+
+------------------------------------------------------------------------
+3. Third-party components that the assembled output contains
+------------------------------------------------------------------------
+
+Listed in the package's own 3rd-Party.txt (copy: third-party/ONLYOFFICE-3rd-Party.txt),
+licences as that file states them:
+Bootstrap (Apache License 2.0), RequireJS ("New" BSD / MIT), jQuery (MIT),
+Megapixel (MIT), SocketIO (MIT), Underscore (MIT), XRegExp (MIT),
+ZeroClipboard (MIT), Hunspell (MPL 1.1 / GPL 2.0 / LGPL 2.1), NodeHun (MIT),
+Backbone (MIT), jQuery.browser (MIT), PerfectScrollbar (MIT), jsrsasign (MIT),
+less (Apache 2), requirejs-text (MIT). The package also holds fonts, spell-check dictionaries,
+the Monaco editor (MIT) and marketplace plug-in libraries (jQuery, Select2),
+each under its own licence; those licence texts are inside the package and are
+not changed here.
+
+The document converter (x2t.js, x2t.wasm) is ONLYOFFICE core compiled to
+WebAssembly. The recipe for our own build of it (Dockerfile, patches, tests,
+build record) is in x2t/, with the licence of every component linked into it in
+x2t/LICENSES.md, including GPL-family and OpenSSL components whose fit with
+AGPL-3.0 is an open legal question there. The converter files themselves are
+NOT part of this repository. The files that assemble-editor.mjs checks today
+are a third-party build pinned by sha256 in pins.json (source:
+https://github.com/wasmtools/office-web, AGPL-3.0); ours is recorded there as
+converterOwn and has not replaced it yet (see README.md, "Converter").
+
+------------------------------------------------------------------------
+4. Source offer (AGPL section 13)
+------------------------------------------------------------------------
+
+See SOURCE-OFFER.md. In short: the complete corresponding source of the
+modified editor served by IMAI Studio Inc. is this repository plus the
+hash-pinned ONLYOFFICE package it names.

@@ -1,0 +1,16 @@
+diff --git a/Common/3dParty/misc/proclimits.h b/Common/3dParty/misc/proclimits.h
+index b4df0d3f..28915305 100644
+--- a/Common/3dParty/misc/proclimits.h
++++ b/Common/3dParty/misc/proclimits.h
+@@ -23,9 +23,10 @@
+  * 
+  **************************************************************************/
+ 
++#include <stddef.h>   // size_t is also needed by the no-op fallbacks below (wasm build defines _RWSTD_NO_SETRLIMIT)
++
+ #if !defined (_RWSTD_NO_SETRLIMIT)
+ 
+-#include <stddef.h>
+ #include <sys/resource.h>   // for setrlimit()
+ 
+ void limit_memory (size_t limit)

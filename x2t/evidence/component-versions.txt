@@ -1,0 +1,19 @@
+freetype   #define FREETYPE_MAJOR  2 ; dir freetype-2.10.4
+zlib       #define ZLIB_VERSION "1.2.11"
+libxml2    #define LIBXML_DOTTED_VERSION "1.2.3"
+cryptopp   #define CRYPTOPP_VERSION 870
+libpng     #define PNG_LIBPNG_VER_STRING "1.5.26"
+libjpeg    #define JPEG_LIB_VERSION        80	/* Compatibility version 8.0 */
+libtiff    ﻿#define TIFFLIB_VERSION_STR "LIBTIFF, Version 3.9.4\nCopyright (c) 1988-1996 Sam Leffler\nCopyright (c) 199
+libmng     /* *  #define MNG_VERSION_TEXT    "1.0.0"                                   * */
+jasper     #define JAS_VERSION "1.900.1"
+openjpeg   dir openjpeg-2.4.0 
+agg        dir agg-2.4 
+jbig        * JBIG-KIT version number
+libpsd     Photoshop CS version, and is compatible with the previous versions of Photoshop. All 
+djvulibre  //C- DjVuLibre-3.5
+xpdf       // Copyright 2003-2013 Glyph & Cog, LLC
+pole       dir Common/3dParty/pole: linux pole.cpp poledump.cpp pole.h poleview.cpp poleview.h testbed.cpp 
+giflib     
+emscripten ICU port: icu4c-68_2 (from the build log)
+

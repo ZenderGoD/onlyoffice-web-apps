@@ -1,0 +1,30 @@
+diff --git a/X2tConverter/build/Qt/X2tConverter.pri b/X2tConverter/build/Qt/X2tConverter.pri
+index 2a655e82..dc5afc7d 100644
+--- a/X2tConverter/build/Qt/X2tConverter.pri
++++ b/X2tConverter/build/Qt/X2tConverter.pri
+@@ -42,7 +42,9 @@ CONFIG += core_x2t
+ CONFIG += core_boost_date_time
+ 
+ include(../../../Common/base.pri)
+-include(../../../Common/3dParty/icu/icu.pri)
++!x2t_wasm {
++	include(../../../Common/3dParty/icu/icu.pri)
++}
+ 
+ core_windows {
+     QMAKE_LFLAGS += /INCREMENTAL:NO
+@@ -160,7 +162,13 @@ LIBS += -L$$CORE_BUILDS_LIBRARIES_PATH -lCryptoPPLib
+ 
+ #All dynamic libs
+ 
+-ADD_DEPENDENCY(graphics, kernel, UnicodeConverter, kernel_network, Fb2File, PdfFile, HtmlFile2, EpubFile, XpsFile, OFDFile, DjVuFile, doctrenderer, DocxRenderer, IWorkFile, HWPFile, StarMathConverter, ooxmlsignature)
++x2t_wasm {
++	ADD_DEPENDENCY(graphics, kernel, UnicodeConverter, kernel_network, Fb2File, PdfFile, HtmlFile2, EpubFile, XpsFile, OFDFile, DjVuFile, DocxRenderer, IWorkFile, HWPFile, StarMathConverter, ooxmlsignature)
++	SOURCES += ../../src/wasm/x2t_wasm_doctrenderer_stub.cpp \
++		../../src/wasm/x2t_wasm_main1.cpp
++} else {
++	ADD_DEPENDENCY(graphics, kernel, UnicodeConverter, kernel_network, Fb2File, PdfFile, HtmlFile2, EpubFile, XpsFile, OFDFile, DjVuFile, doctrenderer, DocxRenderer, IWorkFile, HWPFile, StarMathConverter, ooxmlsignature)
++}
+ 
+ #####################################################
+ # внешнее подключение сторонних библиотек
