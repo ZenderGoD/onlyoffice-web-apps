@@ -17,10 +17,10 @@ names, with a sha256, the official ONLYOFFICE package it modifies
 Running `node assemble-editor.mjs` on that package reproduces the served files
 exactly; the served MANIFEST.json lists the sha256 of every file.
 
-The document converter that the assembler checks today is a third-party build
-(pins.json, converter); the source for it is that third party's repository named
-there and ONLYOFFICE core. Our own build (pins.json, converterOwn; recipe in x2t/)
-is not what the assembled editor loads until pins.json is switched.
+The document converter that the assembler checks is our own build of ONLYOFFICE core
+v9.4.0.129 (pins.json, converter: release x2t-baseline-2026-12-10 of this repository);
+the recipe, the patches and the licence notes are in x2t/. The tuned build (pins.json,
+converterOwn.tuned) is not used.
 
 The exact line that the running service shows to its users (inside the editor's
 About panel, and in the served files as SOURCE-OFFER.txt) is:

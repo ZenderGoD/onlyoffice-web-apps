@@ -65,10 +65,11 @@ WebAssembly. The recipe for our own build of it (Dockerfile, patches, tests,
 build record) is in x2t/, with the licence of every component linked into it in
 x2t/LICENSES.md, including GPL-family and OpenSSL components whose fit with
 AGPL-3.0 is an open legal question there. The converter files themselves are
-NOT part of this repository. The files that assemble-editor.mjs checks today
-are a third-party build pinned by sha256 in pins.json (source:
-https://github.com/wasmtools/office-web, AGPL-3.0); ours is recorded there as
-converterOwn and has not replaced it yet (see README.md, "Converter").
+NOT part of this repository. The files that assemble-editor.mjs checks
+are our baseline build, pinned by sha256 in pins.json (converter; release
+x2t-baseline-2026-12-10 of this repository). The earlier third-party build it replaced
+(https://github.com/wasmtools/office-web, AGPL-3.0) is no longer referenced. The
+tuned build is recorded as converterOwn and is not used (see README.md, "Converter").
 
 ------------------------------------------------------------------------
 4. Source offer (AGPL section 13)

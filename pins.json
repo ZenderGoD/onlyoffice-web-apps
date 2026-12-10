@@ -12,23 +12,22 @@
     ]
   },
   "converter": {
-    "label": "third-party build of ONLYOFFICE core v9.4.0.131: the files assemble-editor.mjs checks today. Our own build (converterOwn) has not replaced it yet",
-    "source": "https://github.com/wasmtools/office-web",
-    "commit": "80b7e9ebcd2b3d8b6f8208eb4f4d526739d6be5e",
+    "label": "our own reproducible build of ONLYOFFICE core v9.4.0.129, the baseline build (recipe in x2t/ of this repository)",
+    "source": "https://github.com/ZenderGoD/onlyoffice-web-apps",
+    "release": "https://github.com/ZenderGoD/onlyoffice-web-apps/releases/tag/x2t-baseline-2026-12-10",
+    "commit": "17bc08985e161ffc519e620accea2797d53da621",
+    "builtFromCommit": "5cbac030406c94ba59cdd61f8c5fd2ff6e08eeeb",
+    "upstreamTag": "v9.4.0.129",
     "files": {
-      "x2t.js": "dd096e9d079aea3d1520b13dafb09f7d9dad3d814ff076bd00050f3362f70610",
-      "x2t.wasm": "743e4ea8f59d1c3145205e3843a99968fc86d10ccec556eb422e012e33c985bd"
+      "x2t.js": "19ccdd5ba0a1920bbeab6ca5bca9df8333056aeedc54f3b906d491ad9453aafb",
+      "x2t.wasm": "032374675e5e3821cce342e854b39b7ba1042df6a082f53c03c8dcc3d93316ec"
     }
   },
   "converterOwn": {
-    "label": "our own reproducible build of ONLYOFFICE core v9.4.0.129 (recipe: x2t/). Informational: assemble-editor.mjs does not read this key yet; the binaries are not in git",
+    "label": "the tuned build of the same recipe (x2t/tuned/). Informational: assemble-editor.mjs does not read this key; not used; the binaries are not in git",
     "recipe": "x2t/",
     "upstreamTag": "v9.4.0.129",
     "upstreamCommit": "a016fc2868b9f99f59dd30aa2088e68bbe5104af",
-    "baseline": {
-      "x2t.js": "19ccdd5ba0a1920bbeab6ca5bca9df8333056aeedc54f3b906d491ad9453aafb",
-      "x2t.wasm": "032374675e5e3821cce342e854b39b7ba1042df6a082f53c03c8dcc3d93316ec"
-    },
     "tuned": {
       "x2t.js": "03394bbe5acbb25187d5469a832d2870afd3cf0c213819f1062a4f914fb39de9",
       "x2t.wasm": "b0a0b805afd8334d0ae9c8d7ad49dbd6850576a3b7308ec45e179e726359907e"

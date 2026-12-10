@@ -27,9 +27,10 @@ Where the files are: the baseline `x2t.wasm` and `x2t.js` are release assets at
 https://github.com/ZenderGoD/onlyoffice-web-apps/releases/tag/x2t-baseline-2026-12-10 (check the sha256 above after
 download; `SHA256SUMS` is attached too). The tuned build is not published; build it from `tuned/`. Compression columns are measurements only: serve-time compression is a separate step.
 
-Which one the editor uses: **neither is wired in yet.** `pins.json` still names the third-party converter that the
-assembler checks today. Our two builds have been run through the smoke test below; a run in a real browser, and the switch
-of `pins.json`, are separate steps (see "Not proven").
+Which one the editor uses: **the baseline.** `pins.json` (`converter`) names the baseline files of release
+`x2t-baseline-2026-12-10`, and the assembler checks them. The tuned build is not used and has not been run in a browser.
+Both builds went through the smoke test below; the baseline was also compared with the earlier third-party converter in
+headless Chrome (see "Not proven" for what that did not cover).
 
 ## Reproduce
 
@@ -113,20 +114,25 @@ scratch twice.
 
 ## Not proven
 
-1. Only five tiny synthetic files, twenty conversions. Not run against real-size documents, charts, equations, large sheets,
-   `.doc/.xls/.ppt/.odt` inputs, or the editor's own test suites. Calls into a dropped library abort the module. A docx with an embedded
-   HTML/RTF part (`altChunk`) was not tried; HTML and RTF code is kept for that reason.
-2. No run in a real browser (Worker in Chrome/Safari) of either binary is part of this folder. The converter's output was only
-   compared with the third-party converter's output on the five files (byte-identical editor binary) and between our own builds.
-3. The 9.4.0.129 editor loading our converter's output was not tested; the third-party converter is 9.4.0.131.
-4. Memory ceiling on big files (`ALLOW_MEMORY_GROWTH`, 1 MiB stack: chosen, not tuned).
+1. The smoke test in this folder is only five tiny synthetic files, twenty conversions. A separate run (not part of this folder)
+   put the baseline into the editor's own browser-office tests (1,575 cases, same results as with the third-party converter)
+   and opened, edited, saved and reopened real-size docx, xlsx and pptx files in headless Chrome 151 with equal content. That
+   run did not cover the tuned build, `.odt` inputs or a 50,000-row `.xls`. Calls into a dropped library abort the module. A docx
+   with an embedded HTML/RTF part (`altChunk`) was not tried; HTML and RTF code is kept for that reason.
+2. Only headless Chrome was used for the baseline; Safari and Firefox were not tried, and the tuned build has not run in any
+   browser. Inside this folder the converter's output was compared with the third-party converter's output on the five files
+   (byte-identical editor binary) and between our own builds.
+3. The 9.4.0.129 editor loading our baseline converter's output was exercised in the Chrome run above; the third-party converter
+   was 9.4.0.131.
+4. Memory ceiling on big files (`ALLOW_MEMORY_GROWTH`, 1 MiB stack: chosen, not tuned). In the Chrome run both converters
+   opened a 20-column xlsx up to 150,000 rows and failed at 175,000 (a 2 GiB heap cap); ours opened large sheets about 10-25 % slower.
 5. Reproducibility on another machine or another day (see "Reproduce").
 6. Licence conclusions: see [LICENSES.md](LICENSES.md), section 4. Items for a lawyer include GPL-family code and OpenSSL 1.1.1f
    inside an AGPL binary.
 7. What the converter reports about itself: both builds stamp `ONLYOFFICE/2.5.565.0` as the producing application in files
    they write (the upstream release build sets the product version; ours does not).
 
-## Differences from the third-party converter the editor uses today
+## Differences from the third-party converter the editor used before
 
 No JavaScript engine (`doctrenderer` is a stand-in that reports failure: PDF/HTML/image rendering through the JS editors and
 server-side change lists are not available); no HEIC decoding; legacy code pages use ONLYOFFICE's own tables instead of ICU;

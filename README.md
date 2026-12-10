@@ -71,12 +71,13 @@ assets with their sha256 (`x2t/SHA256SUMS`). There are two builds: a baseline an
 unused format libraries out of the link.
 
 Where this stands, without rounding up: both builds converted five synthetic files through the editor's own worker with
-output equal to the third-party converter's (editor binary byte-identical), and the tuned build came out byte-identical
-twice from scratch on one machine. Neither has been run in a real browser or on real-size documents as part of this
-repository, and the licence questions in `x2t/LICENSES.md` are open. So **`pins.json` still names the third-party converter**
-(`converter`) and that is what `assemble-editor.mjs` checks; our build's hashes are recorded beside it (`converterOwn`) and will
-replace it only after a browser run and publication. Until then the converter that the assembled editor loads is the
-third-party file, not ours.
+output equal to the earlier third-party converter's (editor binary byte-identical), and the tuned build came out
+byte-identical twice from scratch on one machine. The baseline build was then compared with that third-party converter in
+headless Chrome, on the editor's own test set and on real-size documents, with the same results; the tuned build has not
+been run there. The licence questions in `x2t/LICENSES.md` are open. **`pins.json` now names the baseline build**
+(`converter`: release `x2t-baseline-2026-12-10`, sha256 of both files) and that is what `assemble-editor.mjs` checks. The tuned
+build's hashes stay beside it (`converterOwn`) and it is not used. A service built from this repository loads our baseline
+converter once an editor folder is assembled with these pins.
 
 ## Security note: static code only
 
