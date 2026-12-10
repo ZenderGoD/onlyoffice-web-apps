@@ -23,8 +23,9 @@ release asset or object-store file next to its sha256; the hashes are in [SHA256
 | **baseline** (`./build.sh`): every library the source links | 53,562,679 | 12,137,837 | 8,279,942 | `032374675e5e3821cce342e854b39b7ba1042df6a082f53c03c8dcc3d93316ec` |
 | **tuned** (`tuned/build-tuned.sh`): nine unused format libraries left out of the link | 46,045,504 | 9,477,326 | 6,157,165 | `b0a0b805afd8334d0ae9c8d7ad49dbd6850576a3b7308ec45e179e726359907e` |
 
-Where the files are: `PLACEHOLDER-URL` (not published yet; replace with the release-asset or object-store address, then
-check the sha256 above after download). Compression columns are measurements only: serve-time compression is a separate step.
+Where the files are: the baseline `x2t.wasm` and `x2t.js` are release assets at
+https://github.com/ZenderGoD/onlyoffice-web-apps/releases/tag/x2t-baseline-2026-12-10 (check the sha256 above after
+download; `SHA256SUMS` is attached too). The tuned build is not published; build it from `tuned/`. Compression columns are measurements only: serve-time compression is a separate step.
 
 Which one the editor uses: **neither is wired in yet.** `pins.json` still names the third-party converter that the
 assembler checks today. Our two builds have been run through the smoke test below; a run in a real browser, and the switch
